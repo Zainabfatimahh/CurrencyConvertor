@@ -3,7 +3,6 @@
 CurrencyConvertor is a simple and interactive React web application that lets users convert amounts from one currency to another using up-to-date exchange rates. It provides a clean, user-friendly interface and helps users quickly calculate currency conversions for travel, finance, or learning purposes.
 
 🚀 Features
-
 ✔ Convert between multiple world currencies
 ✔ Real-time or up-datable exchange rates (optional — if implemented)
 ✔ Responsive UI built with React and CSS
